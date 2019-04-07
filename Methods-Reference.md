@@ -10,7 +10,7 @@ This class let you specify which pages will be handled by the xaml live reloader
 public static void Init(Application application)`
 ```
 
-This method is used to register your app class. Using this method allows RealXaml to handle the app life cycle. You must call this method only once and before any other RealXaml methods. The following example will show you the right usage of it.
+This method is used to register your app class. By using this method you are telling RealXaml to handle the app life cycle, listening for xaml changes or code changes. You must call this method only once and before any other RealXaml methods. The following example will show you the right usage of it.
 
 ```c#
 public App()
